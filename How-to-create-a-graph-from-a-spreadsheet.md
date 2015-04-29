@@ -34,7 +34,7 @@ question| Did you hear it? |  heard
 
 
 ### root
-The starting point into the tree, it can be visualized as an arrow starting from a point pointing to a question, a graph must have exactly one root
+The entry point into the graph, it can be visualized as an arrow starting from a point pointing to a question, a graph must have exactly one root
 
 Examples:
 
