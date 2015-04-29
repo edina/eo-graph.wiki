@@ -54,6 +54,8 @@ It is an answer to a question, this type can be visualized as an arrow that conn
 
 Examples:
 
+1.
+
  type  | label | value | from  | to
 -------|-------|-------|-------|----
 answer |  Yes  |  yes  | heard | descending
@@ -61,12 +63,12 @@ answer |  No   |  no   | heard | seen
 
 ![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/two_answers.png)
 
+
+2.
+
  type  | label | value | from  | to
 -------|-------|-------|-------|----
 answer |  Yes  |  yes  | heard | descending
 answer |  No   |  no   | heard | 
 
 ![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/one_final_answer.png)
-
-
-
