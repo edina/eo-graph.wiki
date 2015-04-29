@@ -27,11 +27,11 @@ The question to be asked
 
 Examples:
 
-![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/question.png)
-
  type   | label            | id
 --------|------------------|-------------
 question| Did you hear it? |  heard
+![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/question.png)
+
 
 ### root
 The starting point into the tree, it can be visualized as an arrow starting from a point pointing to a question, a graph must have exactly one root
@@ -59,16 +59,14 @@ Examples:
 answer |  Yes  |  yes  | heard | descending
 answer |  No   |  no   | heard | seen
 
-![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/2_answers.png)
-
-
+![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/two_answers.png)
 
  type  | label | value | from  | to
 -------|-------|-------|-------|----
 answer |  Yes  |  yes  | heard | descending
 answer |  No   |  no   | heard | 
 
-![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/1_final_answer.png)
+![](https://github.com/edina/eo-graph/blob/master/docs/wiki/img/one_final_answer.png)
 
 
 
